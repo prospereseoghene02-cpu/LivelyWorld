@@ -16,6 +16,7 @@ jobs:
           for p in pathlib.Path(".").rglob("*.cs"):
               s = p.read_text(encoding="utf-8", errors="ignore")
               n = re.sub(r"Game\.IsKeyPressed\s*\([^)]+\)", "false", s)
+              n = re.sub(r"^(\s*)(KeyDown|KeyUp)\s*\+?=.*$", r"\1// \2 disabled", n, flags=re.MULTILINE)
               if n != s:
                   p.write_text(n, encoding="utf-8")
           '
