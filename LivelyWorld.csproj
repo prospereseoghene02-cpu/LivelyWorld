@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>netstandard2.0</TargetFramework>
+    <TargetFramework>net472</TargetFramework>
     <AssemblyName>Lively World</AssemblyName>
     <RootNamespace>LivelyWorld</RootNamespace>
     <LangVersion>latest</LangVersion>
@@ -13,6 +13,7 @@
     <Compile Remove="Ambient Events\**" />
     <Compile Remove="obj\**" />
     <Compile Remove="Properties\Settings.Designer.cs" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
     <Reference Include="ScriptHookVDotNet2">
       <HintPath>ScriptHookVDotNet2.dll</HintPath>
       <Private>false</Private>
