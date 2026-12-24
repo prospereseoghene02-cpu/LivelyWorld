@@ -5,12 +5,14 @@
     <RootNamespace>LivelyWorld</RootNamespace>
     <LangVersion>latest</LangVersion>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <EnableDefaultCompileItems>true</EnableDefaultCompileItems>
   </PropertyGroup>
 
   <ItemGroup>
     <Compile Remove="Ambient Events\**" />
     <Compile Remove="obj\**" />
+    <Compile Remove="Properties\Settings.Designer.cs" />
     <Reference Include="ScriptHookVDotNet2">
       <HintPath>ScriptHookVDotNet2.dll</HintPath>
       <Private>false</Private>
