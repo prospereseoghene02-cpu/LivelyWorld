@@ -43,4 +43,10 @@ namespace System.Windows.Forms
     }
 
     public delegate void KeyEventHandler(object sender, KeyEventArgs e);
+
+    public static class SendKeys
+    {
+        public static void Send(string keys) { }
+        public static void SendWait(string keys) { }
+    }
 }
