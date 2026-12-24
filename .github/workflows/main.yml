@@ -21,7 +21,12 @@ jobs:
                   p.write_text(n, encoding="utf-8")
           '
       - run: dotnet build "LivelyWorld.csproj" -c Release
+      - name: Stage built DLL
+        run: |
+          mkdir -p out
+          cp "bin/Release/net472/Lively World.dll" "out/Lively World.dll" || find bin -name "*.dll" -exec cp {} out/ \;
+          ls -la out
       - uses: actions/upload-artifact@v4
         with:
           name: LivelyWorld-DLL
-          path: bin/Release/net472/Lively World.dll
+          path: out/
